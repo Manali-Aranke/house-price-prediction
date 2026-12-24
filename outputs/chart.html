@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>House prices: seen and unseen houses</title>
+<style>
+body{margin:0;padding:28px;background:#fbf8f1;color:#102f27;font:16px/1.45 system-ui,sans-serif}
+h1{margin:0 0 4px;font-size:26px} p{margin:0 0 22px;max-width:860px}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:22px}
+section{background:#fff;border:1px solid #e2dccb;border-radius:12px;padding:18px 20px}
+h2{margin:0 0 12px;font-size:18px}
+.row{display:grid;grid-template-columns:170px 1fr 70px 92px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.row i{height:16px;border-radius:3px;background:#eef0e8}
+.row u{display:block;height:100%;border-radius:3px;background:#b9c8bc}
+.row b{font-weight:600;text-align:right} .row em{font-style:normal;color:#4c5e56;font-size:13px}
+.on span,.on b{font-weight:700} .on u{background:#185844}
+.n{margin:14px 0 0;font-size:13px;color:#4c5e56}
+small{display:block;margin-top:18px;color:#4c5e56}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+</style>
+<h1>The 99% was a score on houses the model had already seen</h1>
+<p>1,460 house sales in Ames, Iowa. Each model learned from 1,022 of them and was then scored on the
+438 it had not seen. The dark bars are the unseen houses.</p>
+<div class="grid"><section><h2>R squared: houses seen in training, and houses held back</h2><div class="row"><span>Linear, seen</span><i><u style="width:87.9%"></u></i><b>0.879</b><em></em></div><div class="row on"><span>Linear, held back</span><i><u style="width:85.1%"></u></i><b>0.851</b><em>report: 85%</em></div><div class="row"><span>Boosting, seen</span><i><u style="width:93.8%"></u></i><b>0.938</b><em></em></div><div class="row on"><span>Boosting, held back</span><i><u style="width:89.0%"></u></i><b>0.890</b><em>report: 95%</em></div><div class="row"><span>XGBoost, seen</span><i><u style="width:100.0%"></u></i><b>0.99997</b><em></em></div><div class="row on"><span>XGBoost, held back</span><i><u style="width:87.6%"></u></i><b>0.876</b><em>report: 99%</em></div><p class="n">XGBoost figures are the ones saved in the 2022 notebook. The other four are re-run here.</p></section><section><h2>Median sale price by overall quality rating</h2><div class="row"><span>Rating 1</span><i><u style="width:11.6%"></u></i><b>$50,150</b><em>2 houses</em></div><div class="row"><span>Rating 2</span><i><u style="width:13.9%"></u></i><b>$60,000</b><em>3 houses</em></div><div class="row"><span>Rating 3</span><i><u style="width:19.9%"></u></i><b>$86,250</b><em>20 houses</em></div><div class="row"><span>Rating 4</span><i><u style="width:25.0%"></u></i><b>$108,000</b><em>116 houses</em></div><div class="row on"><span>Rating 5</span><i><u style="width:30.8%"></u></i><b>$133,000</b><em>397 houses</em></div><div class="row on"><span>Rating 6</span><i><u style="width:37.0%"></u></i><b>$160,000</b><em>374 houses</em></div><div class="row on"><span>Rating 7</span><i><u style="width:46.3%"></u></i><b>$200,141</b><em>319 houses</em></div><div class="row"><span>Rating 8</span><i><u style="width:62.4%"></u></i><b>$269,750</b><em>168 houses</em></div><div class="row"><span>Rating 9</span><i><u style="width:79.8%"></u></i><b>$345,000</b><em>43 houses</em></div><div class="row"><span>Rating 10</span><i><u style="width:100.0%"></u></i><b>$432,390</b><em>18 houses</em></div><p class="n">The rating of material and finish, from 1 to 10. Dark bars: the three ratings that hold three in four houses.</p></section></div>
+<small>Data: Ames Housing, compiled by Dean De Cock, as issued for the Kaggle competition House Prices:
+Advanced Regression Techniques. The data is not part of this repository.</small></html>

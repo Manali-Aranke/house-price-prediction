@@ -1,0 +1,4 @@
+model,accuracy_in_the_2022_report,r2_training_rows_saved_2022,r2_held_back_saved_2022,r2_training_rows_rerun,r2_held_back_rerun
+Linear regression,85%,,0.8510,0.8788,0.8510
+Gradient boosting,95%,0.93786,0.8898,0.9379,0.8902
+XGBoost,99%,0.99997,0.8758,not re-run,not re-run

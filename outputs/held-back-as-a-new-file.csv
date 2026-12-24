@@ -1,0 +1,3 @@
+model,r2_prepared_with_training_steps,r2_prepared_the_2022_test_file_way,typical_miss_pct_training_steps,typical_miss_pct_2022_way
+Linear regression,0.8510,-0.7315,8.0,39.3
+Gradient boosting,0.8902,-0.4047,7.5,34.1

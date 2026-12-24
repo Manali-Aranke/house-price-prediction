@@ -1,0 +1,5 @@
+prices,houses,median,under_100000
+Sale prices in the training file,1460,163000,114
+2022 predictions file,1459,106827,599
+"Re-run, test file prepared the 2022 way",1459,119055,347
+"Re-run, test file prepared like the training rows",1459,157208,121

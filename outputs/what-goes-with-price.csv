@@ -1,0 +1,11 @@
+column,correlation_with_sale_price,share_of_boosting_gain
+OverallQual,0.79,0.482
+GrLivArea,0.71,0.191
+GarageCars,0.64,0.043
+GarageArea,0.62,0.030
+TotalBsmtSF,0.61,
+1stFlrSF,0.61,0.065
+FullBath,0.56,0.001
+TotRmsAbvGrd,0.53,
+YearBuilt,0.52,
+YearRemodAdd,0.51,0.039
