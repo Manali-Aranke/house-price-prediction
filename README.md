@@ -2,6 +2,43 @@
 
 In December 2022 I built a house price model as MSc coursework and reported its best accuracy as 99%. This repository re-runs that notebook step by step, scores every model on houses it never saw, and fixes an error that made every prediction for new houses too low.
 
+**Tools:** Python, Jupyter Notebook, pandas, scikit-learn, XGBoost. **Portfolio:** [manaliaranke.vercel.app](https://manaliaranke.vercel.app)
+
+## The 2022 original, in a Jupyter notebook
+
+![Correlation heatmap from my notebook](original-2022/notebook-correlation-heatmap.png)
+
+The notebook has 295 cells, 140 of them code. It uses pandas and numpy for the data, matplotlib, seaborn and plotly for the charts, and scikit-learn and xgboost for the models. The steps, in order:
+
+1. Load the data and describe it.
+2. Deal with the missing values.
+3. Look at the sale price, the numerical features and how they correlate, then the categorical features.
+4. Log transform the skewed features, encode the categories, scale everything between 0 and 1 and split into training and test sets.
+5. Pick features with a lasso model.
+6. Fit linear regression, gradient boosting and XGBoost.
+7. Write the submission file.
+
+Feature selection, cell 257:
+
+```python
+# Using SelectFromModel with lasso for selecting best features.
+feature_sel_model = SelectFromModel(Lasso(alpha=0.005, random_state=0)) 
+feature_sel_model.fit(X_train, y_train)
+```
+
+The XGBoost model, cell 283:
+
+```python
+xgb0 = XGBRegressor(n_estimators=1000, learning_rate=0.05, gamma=0, subsample=0.75,max_depth=7,random_state=5,
+                   min_child_weight=1,colsample_bytree=0.8)
+```
+
+![Feature importances for the XGBoost model, from my notebook](original-2022/notebook-xgboost-feature-importance.png)
+
+The notebook file is not in this repository, because its saved output shows rows of the competition data.
+
+## The re-check
+
 ![Scores on seen and unseen houses, and price by quality rating](outputs/chart.png)
 
 ## The question
